@@ -1782,41 +1782,9 @@ const formulaData = {
             { name: 'Partial Fractions',        formula: 'P(x)/Q(x) = A/(f₁) + B/(f₂) + ...\nFactor Q(x) first, then solve for constants' },
         ]
     },
-    diffeq: {
-        title: 'Differential Equations',
-        formulas: [
-            { name: 'Separable Form',           formula: 'g(y) dy = f(x) dx\nIntegrate both sides independently' },
-            { name: 'Exponential Growth/Decay', formula: 'dy/dt = ky  →  y = y₀ eᵏᵗ' },
-            { name: 'General Solution',         formula: 'y = Ce^(kt),  find C from initial condition y(0) = y₀' },
-        ]
-    },
-    sequences: {
-        title: 'Sequences & Series Tests',
-        formulas: [
-            { name: 'Divergence Test',          formula: 'If lim aₙ ≠ 0  →  diverges\nIf lim aₙ = 0  →  inconclusive' },
-            { name: 'Geometric Series',         formula: '∑ arⁿ = a/(1−r)  when |r| < 1\nDiverges when |r| ≥ 1' },
-            { name: 'p-Series',                 formula: '∑ 1/nᵖ  converges if p > 1\nDiverges if p ≤ 1' },
-            { name: 'Ratio Test',               formula: 'L = lim |aₙ₊₁/aₙ|\nL<1: converges,  L>1: diverges,  L=1: inconclusive' },
-            { name: 'Root Test',                formula: 'L = lim |aₙ|^(1/n)\nL<1: converges,  L>1: diverges,  L=1: inconclusive' },
-            { name: 'Comparison Test',          formula: '0 ≤ aₙ ≤ bₙ:\nIf ∑bₙ converges → ∑aₙ converges\nIf ∑aₙ diverges → ∑bₙ diverges' },
-            { name: 'Limit Comparison Test',    formula: 'lim (aₙ/bₙ) = L > 0 finite\n→ ∑aₙ and ∑bₙ both converge or both diverge' },
-            { name: 'Alternating Series Test',  formula: '∑(−1)ⁿaₙ converges if:\n1) aₙ > 0  2) aₙ decreasing  3) lim aₙ = 0' },
-            { name: 'Integral Test',            formula: 'If f(x) positive, continuous, decreasing:\n∑f(n) and ∫f(x)dx both converge or both diverge' },
-        ]
-    },
-    taylor: {
-        title: 'Taylor & Maclaurin Series',
-        formulas: [
-            { name: 'Taylor Series',            formula: 'f(x) = Σ f⁽ⁿ⁾(a)/n! · (x−a)ⁿ' },
-            { name: 'Maclaurin — eˣ',           formula: 'eˣ = Σ xⁿ/n! = 1 + x + x²/2! + x³/3! + ...' },
-            { name: 'Maclaurin — sin x',        formula: 'sin x = Σ (−1)ⁿ x²ⁿ⁺¹/(2n+1)! = x − x³/6 + x⁵/120 − ...' },
-            { name: 'Maclaurin — cos x',        formula: 'cos x = Σ (−1)ⁿ x²ⁿ/(2n)! = 1 − x²/2 + x⁴/24 − ...' },
-            { name: 'Maclaurin — 1/(1−x)',      formula: '1/(1−x) = Σ xⁿ = 1 + x + x² + x³ + ...  |x|<1' },
-            { name: 'Radius of Convergence',    formula: 'R = 1 / lim |aₙ₊₁/aₙ|\nConverges for |x−a| < R' },
-            { name: 'Alternating Series Error', formula: '|Error| ≤ first omitted term' },
-            { name: 'Taylor Remainder',         formula: '|Rₙ(x)| ≤ M|x−a|ⁿ⁺¹/(n+1)!\nM = max of |f⁽ⁿ⁺¹⁾| on interval' },
-        ]
-    },
+
+
+
     parametric: {
         title: 'Parametric & Polar',
         formulas: [
@@ -1835,9 +1803,9 @@ const formulaData = {
 const formulaTopics = [
     { id: 'applications', label: 'Applications\nof Integrals' },
     { id: 'techniques',   label: 'Integration\nTechniques' },
-    { id: 'diffeq',       label: 'Differential\nEquations' },
-    { id: 'sequences',    label: 'Sequences\n& Series' },
-    { id: 'taylor',       label: 'Taylor &\nMaclaurin' },
+    
+    
+    
     { id: 'parametric',   label: 'Parametric\n& Polar' },
 ];
 
